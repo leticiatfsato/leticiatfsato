@@ -19,14 +19,14 @@
 ## ⚡ About
 
 I'm a Computer Science student in Recife who likes to build things where **software meets hardware and design**.
-I write Python, tinker with Arduino, and ship small web experiments, and I can't help putting a little art into everything I make (this profile included).
+I write Python, tinker with Arduino, and ship small web experiments, and I can't help putting a little art into everything I make.
 
 ```yaml
 name: Leticia Sato
 studying: Computer Science
 location: Recife, Brazil
 focus: [software, hardware, creative web]
-languages: [Portuguese, Spanish (learning), Korean (learning)]
+languages: [Portuguese, English, Spanish, Korean (learning)]
 ```
 
 ## 🧰 Tech stack
@@ -69,7 +69,6 @@ flowchart LR
 Always up for talking about creative coding, hardware projects, or anything that mixes art with tech.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1b4a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leticiatfsato/)
-[![Spotify](https://img.shields.io/badge/Spotify-e873c9?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/cab02d6l8fjk3uoa0x7hf414d)
 [![itch.io](https://img.shields.io/badge/itch.io-e873c9?style=for-the-badge&logo=itchdotio&logoColor=white)](https://leticiasato.itch.io/)
 
 ---
@@ -77,7 +76,7 @@ Always up for talking about creative coding, hardware projects, or anything that
 ## 🇧🇷 Português
 
 <details>
-<summary><b>Clique para ler em português</b></summary>
+<summary><b>*Clique para ler em português*</b></summary>
 
 ### ⚡ Sobre mim
 
@@ -89,7 +88,7 @@ nome: Leticia Sato
 estudando: Ciência da Computação
 local: Recife, Brasil
 foco: [software, hardware, web criativa]
-idiomas: [Português, Espanhol (aprendendo), Coreano (aprendendo)]
+idiomas: [Português, Inglês, Espanhol, Coreano (aprendendo)]
 ```
 
 ### 🚀 Projetos
@@ -103,10 +102,9 @@ idiomas: [Português, Espanhol (aprendendo), Coreano (aprendendo)]
 ### 🤝 Vamos conversar
 
 Sempre aberta para papo sobre programação criativa, projetos com hardware ou qualquer coisa que misture arte e tecnologia.
-Me encontre no [LinkedIn](https://www.linkedin.com/in/leticiatfsato/) ou no [Spotify](https://open.spotify.com/user/cab02d6l8fjk3uoa0x7hf414d).
-
+Me encontre no [LinkedIn](https://www.linkedin.com/in/leticiatfsato/).
 </details>
 
 ---
 
-<p align="center"><sub>Made with code and paint 🎨</sub></p>
+<p align="center"><sub>Made with code and paint <3 </sub></p>
